@@ -1,6 +1,6 @@
 # 知网爬虫 / CNKI Scraper
 
-本项目存档了个人学习中写的两个脚本，使用 [CloakBrowser](https://github.com/CloakHQ/cloakbrowser) 作为浏览器，使用 [Playwright](https://playwright.dev/) 作为浏览器自动化工具，接入了云码平台作为验证码处理平台，可无头运行。
+本项目存档了个人学习过程中写的两个脚本，使用 [CloakBrowser](https://github.com/CloakHQ/cloakbrowser) 作为浏览器，使用 [Playwright](https://playwright.dev/) 作为浏览器自动化工具，接入了[云码平台](https://www.jfbym.com)作为验证码处理平台，可无头运行。
 
 需自行准备具有下载权限的账号或网络环境、云码平台账户或其他验证码处理方案。
 
